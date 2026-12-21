@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "bounty_url": "https://make.fun/bounty/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13",
+  "repository": "echo7777777111-tech/makefun-good-girl-recipe-20261221",
+  "command": "python3 main.py",
+  "entry_file": "entry.txt",
+  "output": "Good Girl-Inspired Kitchen Perfume (30 g, ~10% fragrance)\nIngredients: perfumer's alcohol 27.0 g; vanilla extract 1.2 g; coffee extract 0.6 g; sweet almond oil 0.4 g; melted cocoa butter 0.3 g; jasmine fragrance oil (skin-safe) 0.3 g; tuberose fragrance oil (skin-safe) 0.2 g.\nMethod: 1) Warm the cocoa butter just until liquid, then whisk it into the almond oil. 2) In a clean glass bottle, combine alcohol, vanilla, coffee, jasmine and tuberose; add the almond-cocoa blend last. 3) Cap, shake 30 seconds, and macerate in a dark cupboard for 14 days, shaking once daily; rest 2 more days before use. The coffee and almond open bright, jasmine and tuberose form the floral heart, and vanilla-cocoa gives the warm dry-down.\nSafety: patch-test on the inner elbow for 24 hours first; stop if irritation occurs. Keep away from eyes, broken skin, heat and flame. Inspired by, not affiliated with, the original.",
+  "output_characters": 905,
+  "ran_at": "2026-12-21T22:17:00+08:00",
+  "result": "success"
+}
